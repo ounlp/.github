@@ -17,9 +17,9 @@
 </h1>
 
 <p align="center">
-  <em>Language and Beyond.</em> We advance natural language processing and machine learning
-  toward trustworthy AI that supports <b>human communication and collaboration</b> —
-  and develop intelligent systems that accelerate progress in <b>science, education, and healthcare</b>.
+  <em>Language and Beyond.</em> We study how language models work with <b>people</b> and with
+  the <b>physical world</b>. Most AI research now builds agents; far less asks what agents do to the
+  people who use them, or whether they hold up in <b>science and engineering</b>.
 </p>
 
 <p align="center">
@@ -41,17 +41,13 @@
 
 ### 🔬 What we study
 
-We work toward **reliable human–AI language systems** — from multi-party dialogue and LLM
-agents to structured prediction and trustworthy deployment in education, healthcare, and science.
+Our lab works on both questions, with the study of conversation as its core method.
 
-| Theme | |
+| Direction | |
 |---|---|
-| **🗣️ Dialogue & Discourse** | Multi-party, multi-modal dialogue systems and discourse-aware modeling. |
-| **🧩 Structured Prediction** | Discourse-aware representation learning and structured prediction over language. |
-| **🤖 LLM Alignment & Agents** | LLM alignment and agentic systems that act and collaborate. |
-| **🎛️ Multimodal Interaction** | Grounded communication across speech, vision, and text. |
-| **🔭 AI for Science** | ML for discovery across materials, chemistry, and the physical sciences. |
-| **🛡️ Trustworthy AI** | Reliable, interpretable AI for education and healthcare. |
+| **🗣️ Conversation among people and agents** | The structure of multi-party interaction: discourse, common ground and coordination between people, between people and agents, and among agents themselves, including coordination nobody intended. |
+| **🔭 Language models for science and engineering** | Training, aligning and interpreting LLMs and multimodal LLMs against simulators, tools and domain data, in hydrology, materials and energy systems. |
+| **🧠 How people think with AI** | How reasoning, learning, trust and sense of agency change when people work with agents, in classrooms, counseling and scientific work. |
 
 <p align="center"><a href="https://ounlp.org/research/"><b>Browse publications by theme →</b></a></p>
 
@@ -77,8 +73,8 @@ agents to structured prediction and trustworthy deployment in education, healthc
 
 ### 🎓 Join us
 
-We welcome students and collaborators excited about NLP/ML for dialogue, agents, and
-trustworthy AI. See [**ounlp.org**](https://ounlp.org) or email
+We welcome students and collaborators excited about conversation, language models for
+science, and how people think with AI. See [**ounlp.org**](https://ounlp.org) or email
 [jie.cao@ou.edu](mailto:jie.cao@ou.edu).
 
 <p align="center"><sub>🌪️ Inspired by Oklahoma's powerful skies, the tornado mark represents resilience and momentum. It reflects the OUNLP Lab's spirit: taming chaos into robust, reliable systems, staying focused through uncertainty, and advancing discovery.</sub></p>
