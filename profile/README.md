@@ -45,9 +45,9 @@ Our lab works on both questions, with the study of conversation as its core meth
 
 | Direction | |
 |---|---|
-| **🗣️ Conversation among people and agents** | The structure of multi-party interaction: discourse, common ground and coordination between people, between people and agents, and among agents themselves, including coordination nobody intended. |
-| **🔭 Language models for science and engineering** | Training, aligning and interpreting LLMs and multimodal LLMs against simulators, tools and domain data, in hydrology, materials and energy systems. |
-| **🧠 How people think with AI** | How reasoning, learning, trust and sense of agency change when people work with agents, in classrooms, counseling and scientific work. |
+| **🗣️ Interaction** — Conversation among humans and AI agents | How humans and AI communicate and coordinate. Understanding the structure of multi-party interaction, including discourse, common ground, and coordination within and across human and artificial agents, with particular attention to emergent and unintended behaviors. |
+| **🔭 Capability** — Language models and agents for science and engineering | How AI acquires and applies domain knowledge. Training, aligning, and interpreting language and multimodal models through interaction with simulators, scientific tools, and domain-specific data across healthcare, hydrology, materials science, and energy systems. |
+| **🧠 Intelligence** — Human–AI collective intelligence | How humans and AI collectively develop capabilities beyond those of either alone. Investigating how humans and AI agents jointly reason, learn, adapt, and create knowledge, and how their interactions give rise to new forms of intelligence in education, counseling, and scientific discovery. |
 
 <p align="center"><a href="https://ounlp.org/research/"><b>Browse publications by theme →</b></a></p>
 
