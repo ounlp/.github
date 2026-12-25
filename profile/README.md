@@ -18,8 +18,9 @@
 
 <p align="center">
   <em>Language and Beyond.</em> We study how language models work with <b>people</b> and with
-  the <b>physical world</b>. Most AI research now builds agents; far less asks what agents do to the
-  people who use them, or whether they hold up in <b>science and engineering</b>.
+  the <b>physical world</b>: how humans and AI agents communicate and coordinate, how AI acquires and
+  applies knowledge in <b>science and engineering</b>, and how people and AI together grow capabilities
+  that neither has alone.
 </p>
 
 <p align="center">
